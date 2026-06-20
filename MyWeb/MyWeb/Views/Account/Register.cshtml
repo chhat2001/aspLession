@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Register Page";
+}
+
+
+@model MyWeb.Models.Users;
+<h2>ចុះឈ្មោះប្រើប្រាស់</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        <hr />
+        <div class="form-group mb-3">
+            <label>Username</label>
+            @Html.EditorFor(model => model.Name, new { htmlAttributes = new { @class = "form-control" } })
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            @Html.EditorFor(model => model.Email, new { htmlAttributes = new { @class = "form-control" } })
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Password</label>
+            @Html.PasswordFor(model => model.Password, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group mb-6">
+            <input type="submit" value="Register Now" class="btn btn-primary" />
+        </div>
+    </div>
+}

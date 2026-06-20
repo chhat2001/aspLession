@@ -1,0 +1,286 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\asp\\Myschool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Dashboard\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Dashboard\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Data\\ApplicatioDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Data\\ApplicatioDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{747A6439-4F0E-4C2F-9BAF-3025FE86E2F7}|Myschool\\Myschool.csproj|D:\\asp\\Myschool\\myschool\\myschool.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{747A6439-4F0E-4C2F-9BAF-3025FE86E2F7}|Myschool\\Myschool.csproj|solutionrelative:myschool\\myschool.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\Dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\Gradetial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\Gradetial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\Contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\Contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\grade.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\grade.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\About.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\About.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\asp\\Myschool\\Myschool\\Views\\Home\\Teacher.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Myschool\\Views\\Home\\Teacher.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 634,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Myschool",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Myschool.csproj",
+              "RelativeDocumentMoniker": "Myschool\\Myschool.csproj",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Myschool.csproj",
+              "RelativeToolTip": "Myschool\\Myschool.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-05T10:04:52.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicatioDbContext.cs",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Data\\ApplicatioDbContext.cs",
+              "RelativeDocumentMoniker": "Myschool\\Data\\ApplicatioDbContext.cs",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Data\\ApplicatioDbContext.cs",
+              "RelativeToolTip": "Myschool\\Data\\ApplicatioDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:59:39.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Program.cs",
+              "RelativeDocumentMoniker": "Myschool\\Program.cs",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Program.cs",
+              "RelativeToolTip": "Myschool\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:32:22.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T11:13:58.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Myschool\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Myschool\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADgvy4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:02:00.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Dashboard\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Dashboard\\Dashboard.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Dashboard\\Dashboard.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Dashboard\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T11:03:04.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Gradetial.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Gradetial.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\Gradetial.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Gradetial.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\Gradetial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T14:08:55.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAIBJwCIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T16:09:14.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Myschool\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Myschool\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:01:45.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACoBAAAAAAAAAIBJwKgBAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T13:08:43.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "grade.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\grade.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\grade.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\grade.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\grade.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T11:01:56.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAIBJwJUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T11:03:07.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T12:44:22.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T16:11:23.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Teacher.cshtml",
+              "DocumentMoniker": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Teacher.cshtml",
+              "RelativeDocumentMoniker": "Myschool\\Views\\Home\\Teacher.cshtml",
+              "ToolTip": "D:\\asp\\Myschool\\Myschool\\Views\\Home\\Teacher.cshtml",
+              "RelativeToolTip": "Myschool\\Views\\Home\\Teacher.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T16:16:37.771Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

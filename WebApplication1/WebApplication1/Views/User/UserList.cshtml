@@ -1,0 +1,204 @@
+﻿@model IEnumerable<WebApplication1.Controllers.UserListViewModel>
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "User List";
+}
+
+<div class="container mt-4">
+    <h2>បញ្ជីអ្នកប្រើប្រាស់</h2>
+
+    <!-- ប៊ូតុងបង្កើតអ្នកប្រើថ្មី -->
+    <button class="btn btn-primary mb-3" data-bs-toggle="modal" data-bs-target="#createUserModal">
+        ➕ បង្កើតអ្នកប្រើថ្មី
+    </button>
+
+    <!-- តារាងបង្ហាញអ្នកប្រើ -->
+    <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>#</th>
+                <th>ឈ្មោះអ្នកប្រើ</th>
+                <th>Email</th>
+                <th>Email Confirmed</th>
+                <th>ទូរស័ព្ទ</th>
+                <th>ស្ថានភាព</th>
+                <th>សកម្មភាព</th>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                int i = 1;
+            }
+            @foreach (var user in Model)
+            {
+                <tr>
+                    <td>@i</td>
+                    <td>@user.UserName</td>
+                    <td>@user.Email</td>
+                    <td>@(user.EmailConfirmed ? "បាទ/ចាស" : "មិនទាន់")</td>
+                    <td>@(user.PhoneNumber ?? "-")</td>
+                    <td>@(user.LockoutEnabled ? "បិទ" : "បើក")</td>
+                    <td>
+                        <button class="btn btn-sm btn-warning edit-btn"
+                                data-id="@user.Id"
+                                data-username="@user.UserName"
+                                data-email="@user.Email"
+                                data-bs-toggle="modal"
+                                data-bs-target="#editUserModal">
+                            កែ
+                        </button>
+                        <button class="btn btn-sm btn-danger delete-btn"
+                                data-id="@user.Id">
+                            លុប
+                        </button>
+                    </td>
+                </tr>
+                i++;
+            }
+        </tbody>
+    </table>
+</div>
+
+<!-- Modal បង្កើតអ្នកប្រើថ្មី -->
+<div class="modal fade" id="createUserModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">បង្កើតអ្នកប្រើថ្មី</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="createUserForm">
+                    <div class="mb-3">
+                        <label>ឈ្មោះអ្នកប្រើ</label>
+                        <input type="text" class="form-control" id="createUsername" required />
+                    </div>
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control" id="createEmail" required />
+                    </div>
+                    <div class="mb-3">
+                        <label>លេខសម្ងាត់</label>
+                        <input type="password" class="form-control" id="createPassword" required />
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">បិទ</button>
+                <button type="button" class="btn btn-primary" id="saveCreateBtn">រក្សាទុក</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal កែប្រែអ្នកប្រើ -->
+<div class="modal fade" id="editUserModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">កែប្រែអ្នកប្រើ</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="editUserForm">
+                    <input type="hidden" id="editUserId" />
+                    <div class="mb-3">
+                        <label>ឈ្មោះអ្នកប្រើ</label>
+                        <input type="text" class="form-control" id="editUsername" required />
+                    </div>
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control" id="editEmail" required />
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">បិទ</button>
+                <button type="button" class="btn btn-warning" id="saveEditBtn">កែប្រែ</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // =================== CREATE USER ===================
+        document.getElementById('saveCreateBtn').addEventListener('click', async function () {
+            const username = document.getElementById('createUsername').value;
+            const email = document.getElementById('createEmail').value;
+            const password = document.getElementById('createPassword').value;
+
+            if (!username || !email || !password) {
+                alert('សូមបំពេញព័ត៌មានឱ្យគ្រប់គ្រាន់');
+                return;
+            }
+
+            const response = await fetch('/User/Create', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `username=${encodeURIComponent(username)}&email=${encodeURIComponent(email)}&password=${encodeURIComponent(password)}`
+            });
+
+            if (response.ok) {
+                alert('បង្កើតជោគជ័យ');
+                location.reload();
+            } else {
+                alert('មានបញ្ហា៖ ' + await response.text());
+            }
+        });
+
+        // =================== EDIT USER ===================
+        document.querySelectorAll('.edit-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const id = this.getAttribute('data-id');
+                const username = this.getAttribute('data-username');
+                const email = this.getAttribute('data-email');
+
+                document.getElementById('editUserId').value = id;
+                document.getElementById('editUsername').value = username;
+                document.getElementById('editEmail').value = email;
+            });
+        });
+
+        document.getElementById('saveEditBtn').addEventListener('click', async function () {
+            const id = document.getElementById('editUserId').value;
+            const username = document.getElementById('editUsername').value;
+            const email = document.getElementById('editEmail').value;
+
+            const response = await fetch('/User/Edit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: `id=${encodeURIComponent(id)}&username=${encodeURIComponent(username)}&email=${encodeURIComponent(email)}`
+            });
+
+            if (response.ok) {
+                alert('កែប្រែជោគជ័យ');
+                location.reload();
+            } else {
+                alert('មានបញ្ហា៖ ' + await response.text());
+            }
+        });
+
+        // =================== DELETE USER ===================
+        document.querySelectorAll('.delete-btn').forEach(btn => {
+            btn.addEventListener('click', async function () {
+                if (!confirm('តើអ្នកប្រាកដជាចង់លុបអ្នកប្រើនេះមែនទេ?')) return;
+
+                const id = this.getAttribute('data-id');
+                const response = await fetch('/User/Delete', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: `id=${encodeURIComponent(id)}`
+                });
+
+                if (response.ok) {
+                    alert('លុបជោគជ័យ');
+                    location.reload();
+                } else {
+                    alert('មានបញ្ហា៖ ' + await response.text());
+                }
+            });
+        });
+    </script>
+}

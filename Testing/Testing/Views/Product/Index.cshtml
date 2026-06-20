@@ -1,0 +1,56 @@
+﻿@model IEnumerable<Testing.Models.Product>
+
+@{
+    ViewData["Title"] = "Product List";
+}
+
+<h1>Product List</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Product</a>
+</p>
+
+<table class="table table-striped align-middle">
+    <thead>
+        <tr>
+            <th>Image</th> @* New Header *@
+            <th>Code</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.Image))
+                    {
+                        <img src="@item.Image" alt="@item.ProductName" style="width:60px; height:60px; object-fit:cover; border-radius:5px;" />
+                    }
+                    else
+                    {
+                        <span class="text-muted" style="font-size: 0.8rem;">No Image</span>
+                    }
+                </td>
+                <td>@Html.DisplayFor(modelItem => item.ProductCode)</td>
+                <td>@Html.DisplayFor(modelItem => item.ProductName)</td>
+                <td>@item.BasePrice.ToString("C")</td> @* Formats as Currency *@
+                <td>@(item.Category?.Name ?? "N/A")</td>
+                <td>
+                    <span class="badge @(item.IsAvailable ? "bg-success" : "bg-danger")">
+                        @(item.IsAvailable ? "Available" : "Out of Stock")
+                    </span>
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.ProductId">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.ProductId">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.ProductId" class="text-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,27 @@
+﻿@model IEnumerable<research.Models.Student>
+
+<h2>Student List</h2>
+
+<a asp-action="ExportToExcel" class="btn btn-success mb-2">
+    Export Excel
+</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>

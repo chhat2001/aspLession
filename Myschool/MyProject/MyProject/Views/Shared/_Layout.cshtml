@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Little Star School</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+
+  
+
+    <style>
+        :root {
+            --primary-gold: #FFB84D;
+            --primary-blue: #4A90E2;
+            --deep-blue: #2C5AA0;
+            --soft-cream: #FFF9F0;
+            --text-dark: #2D3748;
+        }
+
+        body {
+            font-family: 'Battambang', 'Nunito', sans-serif;
+            background-color: var(--soft-cream);
+            color: var(--text-dark);
+        }
+
+        .header-top {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--deep-blue) 100%);
+        }
+
+        .navbar-brand {
+            font-weight: 900;
+            color: var(--deep-blue) !important;
+        }
+
+        .bg-footer {
+            background-color: #1a3a6b;
+        }
+
+        footer a:hover {
+            opacity: 1 !important;
+            color: #FFC107 !important;
+        }
+
+
+        .hover-lift {
+            transition: transform 0.3s ease;
+        }
+
+            .hover-lift:hover {
+                transform: translateY(-10px);
+            }
+    </style>
+</head>
+<body>
+    <header class="sticky-top shadow-sm">
+        <div class="header-top text-white py-2 fs-6">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div>📧 info@littlestarschool.edu.kh | ☎️ +855 12 345 678</div>
+                <div class="d-none d-md-block">ស្វាគមន៍មកកាន់ Little Star School!</div>
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg bg-light ">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3" asp-controller="Home" asp-action="Index">⭐ LITTLE STAR</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a class="nav-link fw-bold" asp-controller="Home" asp-action="Index">ទំព័រដើម</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="/Grade">ថ្នាក់រៀន</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="/Teacher">គ្រូ & បុគ្គលិក</a></li>
+                        <li class="nav-item"><a class="nav-link fw-bold" href="/Contact">ទំនាក់ទំនង</a></li>
+                    </ul>
+                    <form class="d-flex ms-lg-3">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="ស្វែងរក...">
+                            <button class="btn btn-primary" type="submit">🔍</button>
+                        </div>
+                    </form>
+                    <partial name="_LoginPartial" />
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="bg-footer text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                    <h3 class="fs-4 fw-bold">Little Star School</h3>
+                    <p class="opacity-75">យើងខ្ញុំផ្តោតលើការអភិវឌ្ឍសមត្ថភាពកុមារ ទាំងផ្នែកវិជ្ជាជីវៈ សីលធម៌ និងសង្គម ដើម្បីបង្កើតអនាគតដ៏ភ្លឺស្វាង។</p>
+                </div>
+                <div class="col-md-3">
+                    <h4 class="fs-5 fw-bold text-warning">ទំនាក់ទំនង</h4>
+                    <ul class="list-unstyled small opacity-75">
+                        <li class="mb-2">📞 +855 12 345 678</li>
+                        <li class="mb-2">📧 info@littlestarschool.edu.kh</li>
+                        <li>📍 ភ្នំពេញ, ប្រទេសកម្ពុជា</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h4 class="fs-5 fw-bold text-warning">ប៊ូតុងរហ័ស</h4>
+                    <ul class="list-unstyled small">
+                        <li><a href="/Grade" class="text-white text-decoration-none opacity-75">ថ្នាក់រៀន</a></li>
+                        <li><a href="/Teacher" class="text-white text-decoration-none opacity-75">បុគ្គលិក</a></li>
+                        <li><a href="/Contact" class="text-white text-decoration-none opacity-75">ចុះឈ្មោះ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center border-top border-white border-opacity-25 pt-3 small opacity-50">
+                <p>&copy; @DateTime.Now.Year Little Star School. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

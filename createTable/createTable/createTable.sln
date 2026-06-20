@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "createTable", "createTable\createTable.csproj", "{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

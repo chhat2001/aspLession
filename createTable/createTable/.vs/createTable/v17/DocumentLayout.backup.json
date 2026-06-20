@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\asp\\createTable\\createTable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\views\\user\\user.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\views\\user\\user.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|d:\\asp\\createtable\\createtable\\createtable\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FCA31B29-A4C5-4E80-B657-DD6B2F70279C}|createTable\\createTable.csproj|solutionrelative:createtable\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "createTable\\ApplicationContext.cs",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\ApplicationContext.cs",
+              "RelativeToolTip": "createTable\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:03:07.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "createTable\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "createTable\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:01:58.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "createTable\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "createTable\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T11:33:42.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cshtml",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\Views\\User\\User.cshtml",
+              "RelativeDocumentMoniker": "createTable\\Views\\User\\User.cshtml",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\Views\\User\\User.cshtml",
+              "RelativeToolTip": "createTable\\Views\\User\\User.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T11:23:45.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\appsettings.json",
+              "RelativeDocumentMoniker": "createTable\\appsettings.json",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\appsettings.json",
+              "RelativeToolTip": "createTable\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-22T11:27:15.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "createTable\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "createTable\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T11:23:53.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\asp\\createTable\\createTable\\createTable\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "createTable\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\asp\\createTable\\createTable\\createTable\\Controllers\\UserController.cs",
+              "RelativeToolTip": "createTable\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:21:56.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

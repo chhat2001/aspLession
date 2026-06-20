@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Admin Panel</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .admin-wrapper {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .admin-sidebar {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+            .admin-sidebar h3 {
+                padding: 0 20px;
+                margin-bottom: 30px;
+                font-size: 1.5rem;
+            }
+
+            .admin-sidebar .nav-link {
+                color: #ecf0f1;
+                padding: 12px 20px;
+                display: flex;
+                align-items: center;
+                text-decoration: none;
+                transition: all 0.3s;
+            }
+
+                .admin-sidebar .nav-link:hover {
+                    background: #34495e;
+                    padding-left: 30px;
+                }
+
+                .admin-sidebar .nav-link.active {
+                    background: #3498db;
+                    border-left: 4px solid #2980b9;
+                }
+
+                .admin-sidebar .nav-link i {
+                    margin-right: 10px;
+                    width: 20px;
+                }
+
+        .admin-content {
+            flex: 1;
+            margin-left: 250px;
+            background: #ecf0f1;
+        }
+
+        .admin-header {
+            background: white;
+            padding: 20px 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .admin-body {
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-wrapper">
+        <!-- Sidebar -->
+        <div class="admin-sidebar">
+            <h3>Admin Panel</h3>
+            <nav>
+                <a href="/User/Dashboard" class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Dashboard" ? "active" : "")">
+                    <i>📊</i> Dashboard
+                </a>
+                <a href="/User/UserList" class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "UserList" ? "active" : "")">
+                    <i>👥</i> User List
+                </a>
+                <a href="/User/Users" class="nav-link @(ViewContext.RouteData.Values["action"]?.ToString() == "Users" ? "active" : "")">
+                    <i>👤</i> Users
+                </a>
+                <a href="/Products" class="nav-link">
+                    <i>📦</i> Products
+                </a>
+                <a href="/Orders" class="nav-link">
+                    <i>📋</i> Orders
+                </a>
+                <a href="/Settings" class="nav-link">
+                    <i>⚙️</i> Settings
+                </a>
+            </nav>
+        </div>
+
+        <!-- Content Area -->
+        <div class="admin-content">
+            <div class="admin-header">
+                <h1>@ViewData["Title"]</h1>
+                <div>
+                    <span><a asp-area="Identity" asp-page="/Account/Manage/Index" title="Manage">Hello @User.Identity?.Name!</a></span>
+
+                    <span class="ms-3">
+                        <a class="btn btn-outline-danger btn-sm"
+                           asp-area="Identity"
+                           asp-page="/Account/Logout"
+                           asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
+                            Logout
+                        </a>
+                    </span>
+                </div>
+            </div>
+            <div class="admin-body">
+                @RenderBody()
+            </div>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

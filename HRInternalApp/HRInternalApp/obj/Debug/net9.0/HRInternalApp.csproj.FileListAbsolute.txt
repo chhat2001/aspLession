@@ -1,0 +1,9 @@
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.csproj.AssemblyReference.cache
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.AssemblyInfoInputs.cache
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.AssemblyInfo.cs
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.csproj.CoreCompileInputs.cache
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.MvcApplicationPartsAssemblyInfo.cache
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.RazorAssemblyInfo.cache
+D:\asp\HRInternalApp\HRInternalApp\obj\Debug\net9.0\HRInternalApp.RazorAssemblyInfo.cs

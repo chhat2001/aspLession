@@ -1,0 +1,220 @@
+﻿@{
+    ViewData["Title"] = "Home - Welcome to Our School";
+}
+
+<!-- A. Banner + Slider Section -->
+<section class="banner-section">
+    <div id="schoolCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="~/images/slide1.jpg" class="d-block w-100" alt="School Building">
+                <div class="carousel-caption">
+                    <h3>Welcome to Our School</h3>
+                    <p>Quality Education for Future Leaders</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="~/images/slide2.jpg" class="d-block w-100" alt="Students Learning">
+                <div class="carousel-caption">
+                    <h3>Modern Learning Environment</h3>
+                    <p>Smart classrooms and advanced facilities</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="~/images/slide3.jpg" class="d-block w-100" alt="School Activities">
+                <div class="carousel-caption">
+                    <h3>Extracurricular Activities</h3>
+                    <p>Developing talents beyond academics</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</section>
+
+<!-- B. Achievements / Core Values Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Our Core Values</h2>
+            <p class="text-muted">What makes our school special</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <i class="fas fa-graduation-cap fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Quality Education</h5>
+                        <p class="card-text">We provide high-quality education with experienced teachers and modern curriculum.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <i class="fas fa-laptop-code fa-3x text-success mb-3"></i>
+                        <h5 class="card-title">Smart Learning</h5>
+                        <p class="card-text">Technology-integrated learning environment with digital resources and tools.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <i class="fas fa-school fa-3x text-info mb-3"></i>
+                        <h5 class="card-title">Modern Environment</h5>
+                        <p class="card-text">Safe, clean, and modern facilities designed for optimal learning experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- C. Program of Study Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Program of Study</h2>
+            <p class="text-muted">Our educational programs</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Kindergarten -->
+            <div class="col-md-4">
+                <div class="program-card card h-100 shadow">
+                    <img src="~/images/kindergarten.jpg" class="card-img-top" alt="Kindergarten">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Kindergarten</h5>
+                        <p class="card-text">Early childhood education for ages 3-5 years.</p>
+                        <div class="schedule-info">
+                            <small class="text-muted">
+                                <i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 12:00 PM
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Primary -->
+            <div class="col-md-4">
+                <div class="program-card card h-100 shadow">
+                    <img src="~/images/primary.jpg" class="card-img-top" alt="Primary School">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Primary School</h5>
+                        <p class="card-text">Grades 1-6 with comprehensive curriculum.</p>
+                        <div class="schedule-info">
+                            <small class="text-muted">
+                                <i class="fas fa-clock"></i> Mon-Fri: 7:30 AM - 2:00 PM
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secondary -->
+            <div class="col-md-4">
+                <div class="program-card card h-100 shadow">
+                    <img src="~/images/secondary.jpg" class="card-img-top" alt="Secondary School">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Secondary School</h5>
+                        <p class="card-text">Grades 7-12 preparing for higher education.</p>
+                        <div class="schedule-info">
+                            <small class="text-muted">
+                                <i class="fas fa-clock"></i> Mon-Fri: 7:30 AM - 3:00 PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- D. News & Announcement Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">News & Announcements</h2>
+            <p class="text-muted">Latest updates from our school</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- News 1 -->
+            <div class="col-md-4">
+                <div class="card news-card h-100 shadow">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">New</span>
+                        <h5 class="card-title">School Opening Date</h5>
+                        <p class="card-text">The new academic year will start on September 1st, 2024.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">
+                            <i class="fas fa-calendar"></i> August 15, 2024
+                        </small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News 2 -->
+            <div class="col-md-4">
+                <div class="card news-card h-100 shadow">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">Event</span>
+                        <h5 class="card-title">Sports Day 2024</h5>
+                        <p class="card-text">Annual sports competition will be held on October 20th, 2024.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">
+                            <i class="fas fa-calendar"></i> August 10, 2024
+                        </small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News 3 -->
+            <div class="col-md-4">
+                <div class="card news-card h-100 shadow">
+                    <div class="card-body">
+                        <span class="badge bg-info mb-2">Achievement</span>
+                        <h5 class="card-title">Math Competition Results</h5>
+                        <p class="card-text">Our students won first prize in the national math competition.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">
+                            <i class="fas fa-calendar"></i> August 5, 2024
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="#" class="btn btn-primary">View All News</a>
+        </div>
+    </div>
+</section>

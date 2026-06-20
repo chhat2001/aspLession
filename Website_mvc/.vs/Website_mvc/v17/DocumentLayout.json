@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\asp\\Website_mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\pages\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\pages\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|d:\\asp\\website_mvc\\website_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA8B2B61-FBD3-4780-B6B8-69A60FBD7717}|Website_mvc\\Website_mvc.csproj|solutionrelative:website_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 327,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Pages\\Error.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Website_mvc\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T11:03:58.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Website_mvc\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T11:03:55.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Pages\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Pages\\_Layout.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Pages\\_Layout.cshtml",
+              "RelativeToolTip": "Website_mvc\\Pages\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T11:03:48.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Website_mvc\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T13:16:36.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Website_mvc\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T13:09:08.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Website_mvc\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T13:02:55.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\Product.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Views\\Home\\Product.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\Product.cshtml",
+              "RelativeToolTip": "Website_mvc\\Views\\Home\\Product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T13:18:34.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Website_mvc\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Website_mvc\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:06:35.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Program.cs",
+              "RelativeDocumentMoniker": "Website_mvc\\Program.cs",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Program.cs",
+              "RelativeToolTip": "Website_mvc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:03:18.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Website_mvc\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\asp\\Website_mvc\\Website_mvc\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Website_mvc\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T13:20:23.964Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

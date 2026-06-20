@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Teacher & Staff";
+}
+
+<h2 class="fw-bold text-center mb-4">Our Teachers & Staff</h2>
+
+<div class="row">
+    @for (int i = 1; i <= 6; i++)
+    {
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <img src="~/images/teacher.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Teacher @i</h5>
+                    <p>Subject: English</p>
+                    <p>Experience: 5 years</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>

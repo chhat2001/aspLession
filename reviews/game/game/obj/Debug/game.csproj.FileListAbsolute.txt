@@ -1,0 +1,10 @@
+D:\asp\reviews\game\game\bin\Debug\game.exe.config
+D:\asp\reviews\game\game\bin\Debug\game.exe
+D:\asp\reviews\game\game\bin\Debug\game.pdb
+D:\asp\reviews\game\game\obj\Debug\game.csproj.AssemblyReference.cache
+D:\asp\reviews\game\game\obj\Debug\game.Properties.Resources.resources
+D:\asp\reviews\game\game\obj\Debug\game.csproj.GenerateResource.cache
+D:\asp\reviews\game\game\obj\Debug\game.csproj.CoreCompileInputs.cache
+D:\asp\reviews\game\game\obj\Debug\game.exe
+D:\asp\reviews\game\game\obj\Debug\game.pdb
+D:\asp\reviews\game\game\obj\Debug\game.exe.config
